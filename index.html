@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Roundup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Project Roundup</h1>
+    <p class="sub">Games and experiments, all in one place.</p>
+    <nav id="tabs" aria-label="Filter by category">
+      <button data-cat="all" class="active">All</button>
+      <button data-cat="kids">Kids' games</button>
+      <button data-cat="mine">My games</button>
+      <button data-cat="other">Other</button>
+    </nav>
+  </header>
+
+  <main id="grid" aria-live="polite"></main>
+
+  <footer>
+    <span id="count"></span> ·
+    <a href="https://github.com/bacipperly">github.com/bacipperly</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
