@@ -148,7 +148,7 @@
     "title": "2023 Portfolio Refresh",
     "blurb": "",
     "category": "other",
-    "hidden": false,
+    "hidden": true,
     "play": null,
     "source": "https://github.com/bacipperly/2023_portfolio_refresh",
     "language": "HTML",
