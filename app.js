@@ -20,16 +20,16 @@ function card(p) {
   const link = p.play || p.source;
   return `
     <article class="card" style="--h:${h}">
-      <a class="tile" href="${esc(link)}" aria-label="Open ${esc(p.title)}">
+      <a class="tile" href="${esc(link)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.title)}">
         <span>${esc(p.title.charAt(0))}</span>
       </a>
       <div class="body">
         <span class="tag tag-${esc(p.category)}">${esc(LABELS[p.category] || p.category)}</span>
-        <h2><a href="${esc(link)}">${esc(p.title)}</a></h2>
+        <h2><a href="${esc(link)}" target="_blank" rel="noopener">${esc(p.title)}</a></h2>
         <p>${esc(p.blurb) || "<em>No description yet.</em>"}</p>
         <div class="links">
-          ${p.play ? `<a class="play" href="${esc(p.play)}">Play</a>` : ""}
-          <a href="${esc(p.source)}">Code</a>
+          ${p.play ? `<a class="play" href="${esc(p.play)}" target="_blank" rel="noopener">Play</a>` : ""}
+          <a href="${esc(p.source)}" target="_blank" rel="noopener">Code</a>
           <time datetime="${esc(p.updated)}">Updated ${esc(p.updated)}</time>
         </div>
       </div>
