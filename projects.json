@@ -9,6 +9,19 @@
     "source": "https://github.com/bacipperly/critter-dash",
     "language": "HTML",
     "created": "2026-12-13",
+    "updated": "2026-12-13",
+    "image": "images/critter-dash.jpg"
+  },
+  {
+    "repo": "project-roundup",
+    "title": "Project Roundup",
+    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
+    "category": "other",
+    "hidden": true,
+    "play": "https://bacipperly.github.io/project-roundup/",
+    "source": "https://github.com/bacipperly/project-roundup",
+    "language": "CSS",
+    "created": "2026-12-10",
     "updated": "2026-12-13"
   },
   {
@@ -21,7 +34,8 @@
     "source": "https://github.com/bacipperly/meow-meow-cat",
     "language": "JavaScript",
     "created": "2026-12-12",
-    "updated": "2026-12-12"
+    "updated": "2026-12-12",
+    "image": "images/meow-meow-cat.jpg"
   },
   {
     "repo": "haul-stars",
@@ -33,19 +47,8 @@
     "source": "https://github.com/bacipperly/haul-stars",
     "language": "HTML",
     "created": "2026-11-30",
-    "updated": "2026-12-11"
-  },
-  {
-    "repo": "project-roundup",
-    "title": "Project Roundup",
-    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
-    "category": "other",
-    "hidden": true,
-    "play": "https://bacipperly.github.io/project-roundup/",
-    "source": "https://github.com/bacipperly/project-roundup",
-    "language": "CSS",
-    "created": "2026-12-10",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11",
+    "image": "images/haul-stars.jpg"
   },
   {
     "repo": "school",
@@ -57,7 +60,8 @@
     "source": "https://github.com/bacipperly/school",
     "language": "JavaScript",
     "created": "2026-12-05",
-    "updated": "2026-12-05"
+    "updated": "2026-12-05",
+    "image": "images/school.jpg"
   },
   {
     "repo": "rainbow-road",
@@ -69,7 +73,8 @@
     "source": "https://github.com/bacipperly/rainbow-road",
     "language": "HTML",
     "created": "2026-12-05",
-    "updated": "2026-12-05"
+    "updated": "2026-12-05",
+    "image": "images/rainbow-road.jpg"
   },
   {
     "repo": "ship-forge",
@@ -81,7 +86,8 @@
     "source": "https://github.com/bacipperly/ship-forge",
     "language": "HTML",
     "created": "2026-12-04",
-    "updated": "2026-12-04"
+    "updated": "2026-12-04",
+    "image": "images/ship-forge.jpg"
   },
   {
     "repo": "fly",
@@ -93,7 +99,8 @@
     "source": "https://github.com/bacipperly/fly",
     "language": "HTML",
     "created": "2026-12-03",
-    "updated": "2026-12-03"
+    "updated": "2026-12-03",
+    "image": "images/fly.jpg"
   },
   {
     "repo": "cat-game",
@@ -105,7 +112,8 @@
     "source": "https://github.com/bacipperly/cat-game",
     "language": "HTML",
     "created": "2026-11-30",
-    "updated": "2026-11-30"
+    "updated": "2026-11-30",
+    "image": "images/cat-game.jpg"
   },
   {
     "repo": "ragdoll-tenants",
@@ -117,7 +125,8 @@
     "source": "https://github.com/bacipperly/ragdoll-tenants",
     "language": "TypeScript",
     "created": "2026-11-18",
-    "updated": "2026-11-29"
+    "updated": "2026-11-29",
+    "image": "images/ragdoll-tenants.jpg"
   },
   {
     "repo": "rush-santa",
@@ -129,7 +138,8 @@
     "source": "https://github.com/bacipperly/rush-santa",
     "language": "TypeScript",
     "created": "2026-11-28",
-    "updated": "2026-11-29"
+    "updated": "2026-11-29",
+    "image": "images/rush-santa.jpg"
   },
   {
     "repo": "turkey-versus-person",
@@ -141,7 +151,8 @@
     "source": "https://github.com/bacipperly/turkey-versus-person",
     "language": "JavaScript",
     "created": "2026-11-24",
-    "updated": "2026-11-24"
+    "updated": "2026-11-24",
+    "image": "images/turkey-versus-person.jpg"
   },
   {
     "repo": "hush-hollow",
@@ -153,7 +164,8 @@
     "source": "https://github.com/bacipperly/hush-hollow",
     "language": "HTML",
     "created": "2026-11-18",
-    "updated": "2026-11-18"
+    "updated": "2026-11-18",
+    "image": "images/hush-hollow.jpg"
   },
   {
     "repo": "Tiny-Tenants",
@@ -165,7 +177,8 @@
     "source": "https://github.com/bacipperly/Tiny-Tenants",
     "language": "TypeScript",
     "created": "2026-11-16",
-    "updated": "2026-11-18"
+    "updated": "2026-11-18",
+    "image": "images/Tiny-Tenants.jpg"
   },
   {
     "repo": "Spin-Cycle",
@@ -177,7 +190,8 @@
     "source": "https://github.com/bacipperly/Spin-Cycle",
     "language": "HTML",
     "created": "2026-11-16",
-    "updated": "2026-11-17"
+    "updated": "2026-11-17",
+    "image": "images/Spin-Cycle.jpg"
   },
   {
     "repo": "2023_portfolio_refresh",

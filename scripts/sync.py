@@ -15,7 +15,7 @@ from pathlib import Path
 USER = "bacipperly"
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "projects.json"
-HAND_EDITED = ("category", "title", "blurb", "hidden")
+HAND_EDITED = ("category", "title", "blurb", "hidden", "image")
 
 
 def gh(*args):
