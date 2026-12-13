@@ -19,7 +19,8 @@ function card(p) {
   const h = hue(p.repo);
   const link = p.play || p.source;
   const pic = p.image
-    ? `<img src="${esc(p.image)}" alt="" loading="lazy">`
+    ? `<img src="${esc(p.image)}" alt="" loading="lazy"
+         onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'letter',textContent:${esc(JSON.stringify(p.title.charAt(0)))}}))">`
     : `<span class="letter">${esc(p.title.charAt(0))}</span>`;
   // The picture and title form one large link: the main tap target.
   return `
