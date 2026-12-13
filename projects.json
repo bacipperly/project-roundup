@@ -1,5 +1,29 @@
 [
   {
+    "repo": "critter-dash",
+    "title": "Critter Dash",
+    "blurb": "A hand-colored critter racing game for the iPad",
+    "category": "kids",
+    "hidden": false,
+    "play": "https://bacipperly.github.io/critter-dash/",
+    "source": "https://github.com/bacipperly/critter-dash",
+    "language": "HTML",
+    "created": "2026-12-13",
+    "updated": "2026-12-13"
+  },
+  {
+    "repo": "meow-meow-cat",
+    "title": "Meow Meow Cat",
+    "blurb": "Meow Meow Cat: a birthday party game for the iPad",
+    "category": "kids",
+    "hidden": false,
+    "play": "https://bacipperly.github.io/meow-meow-cat/",
+    "source": "https://github.com/bacipperly/meow-meow-cat",
+    "language": "JavaScript",
+    "created": "2026-12-12",
+    "updated": "2026-12-12"
+  },
+  {
     "repo": "haul-stars",
     "title": "Haul Stars",
     "blurb": "A strange little space-trucking game: haul cargo, beat Dusty Valentine, rob a casino.",
@@ -9,7 +33,19 @@
     "source": "https://github.com/bacipperly/haul-stars",
     "language": "HTML",
     "created": "2026-11-30",
-    "updated": "2026-12-09"
+    "updated": "2026-12-11"
+  },
+  {
+    "repo": "project-roundup",
+    "title": "Project Roundup",
+    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
+    "category": "other",
+    "hidden": true,
+    "play": "https://bacipperly.github.io/project-roundup/",
+    "source": "https://github.com/bacipperly/project-roundup",
+    "language": "CSS",
+    "created": "2026-12-10",
+    "updated": "2026-12-10"
   },
   {
     "repo": "school",
