@@ -1,5 +1,30 @@
 [
   {
+    "repo": "hair-salon",
+    "title": "Hair Salon",
+    "blurb": "Hair Salon — a cute make-over game for iPad",
+    "category": "kids",
+    "hidden": false,
+    "play": "https://bacipperly.github.io/hair-salon/",
+    "source": "https://github.com/bacipperly/hair-salon",
+    "language": "JavaScript",
+    "created": "2026-12-19",
+    "updated": "2026-12-19",
+    "image": "images/hair-salon.jpg"
+  },
+  {
+    "repo": "project-roundup",
+    "title": "Project Roundup",
+    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
+    "category": "other",
+    "hidden": true,
+    "play": "https://bacipperly.github.io/project-roundup/",
+    "source": "https://github.com/bacipperly/project-roundup",
+    "language": "HTML",
+    "created": "2026-12-10",
+    "updated": "2026-12-19"
+  },
+  {
     "repo": "foxies",
     "title": "Foxies",
     "blurb": "Foxies: a cozy iPad pet game designed by a kid for her sister",
@@ -11,18 +36,6 @@
     "created": "2026-12-19",
     "updated": "2026-12-19",
     "image": "images/foxies.jpg"
-  },
-  {
-    "repo": "project-roundup",
-    "title": "Project Roundup",
-    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
-    "category": "other",
-    "hidden": true,
-    "play": "https://bacipperly.github.io/project-roundup/",
-    "source": "https://github.com/bacipperly/project-roundup",
-    "language": "JavaScript",
-    "created": "2026-12-10",
-    "updated": "2026-12-19"
   },
   {
     "repo": "critter-dash",
