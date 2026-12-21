@@ -2,14 +2,14 @@
   {
     "repo": "lofi-map-maker",
     "title": "Lofi Map Maker",
-    "blurb": "Paint pixel-glyph fantasy maps: terrain brushes, auto-joining roads & rivers, retro themes, and a climate-driven island generator",
+    "blurb": "Paint pixel-glyph fantasy maps: terrain brushes, roads, rivers, lakes & sea routes, retro themes, and a climate-driven island generator",
     "category": "mine",
     "hidden": false,
     "play": "https://bacipperly.github.io/lofi-map-maker/",
     "source": "https://github.com/bacipperly/lofi-map-maker",
     "language": "HTML",
     "created": "2026-12-20",
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "image": "images/lofi-map-maker.jpg"
   },
   {
