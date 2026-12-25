@@ -1,5 +1,18 @@
 [
   {
+    "repo": "gingerbread-house",
+    "title": "Gingerbread House",
+    "blurb": "Gingerbread House: a cozy Christmas chase game for iPad, designed by Amelia",
+    "category": "kids",
+    "hidden": false,
+    "play": "https://bacipperly.github.io/gingerbread-house/",
+    "source": "https://github.com/bacipperly/gingerbread-house",
+    "language": "HTML",
+    "created": "2026-12-25",
+    "updated": "2026-12-25",
+    "image": "images/gingerbread-house.jpg"
+  },
+  {
     "repo": "lofi-map-maker",
     "title": "Lofi Map Maker",
     "blurb": "Paint pixel-glyph fantasy maps: terrain brushes, roads, rivers, lakes & sea routes, retro themes, and a climate-driven island generator",
@@ -8,34 +21,9 @@
     "play": "https://bacipperly.github.io/lofi-map-maker/",
     "source": "https://github.com/bacipperly/lofi-map-maker",
     "language": "HTML",
-    "created": "2026-12-20",
-    "updated": "2026-12-21",
+    "created": "2026-12-21",
+    "updated": "2026-12-22",
     "image": "images/lofi-map-maker.jpg"
-  },
-  {
-    "repo": "hair-salon",
-    "title": "Hair Salon",
-    "blurb": "Hair Salon — a cute make-over game for iPad",
-    "category": "kids",
-    "hidden": false,
-    "play": "https://bacipperly.github.io/hair-salon/",
-    "source": "https://github.com/bacipperly/hair-salon",
-    "language": "JavaScript",
-    "created": "2026-12-19",
-    "updated": "2026-12-19",
-    "image": "images/hair-salon.jpg"
-  },
-  {
-    "repo": "project-roundup",
-    "title": "Project Roundup",
-    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
-    "category": "other",
-    "hidden": true,
-    "play": "https://bacipperly.github.io/project-roundup/",
-    "source": "https://github.com/bacipperly/project-roundup",
-    "language": "HTML",
-    "created": "2026-12-10",
-    "updated": "2026-12-19"
   },
   {
     "repo": "foxies",
@@ -47,21 +35,46 @@
     "source": "https://github.com/bacipperly/foxies",
     "language": "HTML",
     "created": "2026-12-19",
-    "updated": "2026-12-19",
+    "updated": "2026-12-22",
     "image": "images/foxies.jpg"
   },
   {
-    "repo": "critter-dash",
-    "title": "Critter Dash",
-    "blurb": "A hand-colored critter racing game for the iPad",
+    "repo": "project-roundup",
+    "title": "Project Roundup",
+    "blurb": "An index of all my GitHub projects: kids' games, my games, and more",
+    "category": "other",
+    "hidden": true,
+    "play": "https://bacipperly.github.io/project-roundup/",
+    "source": "https://github.com/bacipperly/project-roundup",
+    "language": "HTML",
+    "created": "2026-12-10",
+    "updated": "2026-12-21"
+  },
+  {
+    "repo": "hair-salon",
+    "title": "Hair Salon",
+    "blurb": "Hair Salon — a cute make-over game for iPad",
     "category": "kids",
     "hidden": false,
-    "play": "https://bacipperly.github.io/critter-dash/",
-    "source": "https://github.com/bacipperly/critter-dash",
-    "language": "HTML",
-    "created": "2026-12-13",
-    "updated": "2026-12-13",
-    "image": "images/critter-dash.jpg"
+    "play": "https://bacipperly.github.io/hair-salon/",
+    "source": "https://github.com/bacipperly/hair-salon",
+    "language": "JavaScript",
+    "created": "2026-12-19",
+    "updated": "2026-12-21",
+    "image": "images/hair-salon.jpg"
+  },
+  {
+    "repo": "school",
+    "title": "School",
+    "blurb": "School — a game by Amelia. Cute dinosaur school-day game for iPad.",
+    "category": "kids",
+    "hidden": false,
+    "play": "https://bacipperly.github.io/school/",
+    "source": "https://github.com/bacipperly/school",
+    "language": "JavaScript",
+    "created": "2026-12-05",
+    "updated": "2026-12-21",
+    "image": "images/school.jpg"
   },
   {
     "repo": "meow-meow-cat",
@@ -73,8 +86,21 @@
     "source": "https://github.com/bacipperly/meow-meow-cat",
     "language": "JavaScript",
     "created": "2026-12-12",
-    "updated": "2026-12-12",
+    "updated": "2026-12-21",
     "image": "images/meow-meow-cat.jpg"
+  },
+  {
+    "repo": "critter-dash",
+    "title": "Critter Dash",
+    "blurb": "A hand-colored critter racing game for the iPad",
+    "category": "kids",
+    "hidden": false,
+    "play": "https://bacipperly.github.io/critter-dash/",
+    "source": "https://github.com/bacipperly/critter-dash",
+    "language": "HTML",
+    "created": "2026-12-13",
+    "updated": "2026-12-21",
+    "image": "images/critter-dash.jpg"
   },
   {
     "repo": "haul-stars",
@@ -88,19 +114,6 @@
     "created": "2026-11-30",
     "updated": "2026-12-11",
     "image": "images/haul-stars.jpg"
-  },
-  {
-    "repo": "school",
-    "title": "School",
-    "blurb": "School — a game by Amelia. Cute dinosaur school-day game for iPad.",
-    "category": "kids",
-    "hidden": false,
-    "play": "https://bacipperly.github.io/school/",
-    "source": "https://github.com/bacipperly/school",
-    "language": "JavaScript",
-    "created": "2026-12-05",
-    "updated": "2026-12-05",
-    "image": "images/school.jpg"
   },
   {
     "repo": "rainbow-road",
